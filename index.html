@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+        button {
+            padding: 12px 25px;
+            margin: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to Home Page</h1>
+
+    <button onclick="goToPage1()">POWER</button>
+    <button onclick="goToPage2()">WRITE</button>
+
+    <script>
+        function goToPage1() {
+            window.location.href = "power.html";
+        }
+
+        function goToPage2() {
+            window.location.href = "writting.html";
+        }
+    </script>
+
+</body>
+</html>
